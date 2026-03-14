@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Rajeshwari Global – Premium Cocopeat & Coir Exports from India</title>
+<meta name="description" content="Rajeshwari Global exports premium cocopeat blocks, briquettes, and coir grow bags from Sathyamangalam, Tamil Nadu, India to global markets."/>
+<meta name="keywords" content="cocopeat export India, coir fibre exporter, cocopeat blocks Tamil Nadu, grow bags supplier, coir pith exporter"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<style>
+:root{--earth:#1c3a1e;--forest:#2a5c2e;--moss:#4a8c50;--sage:#7ab87f;--mist:#e8f2e9;--parchment:#faf7f2;--amber:#c07c2a;--gold:#d4962f;--gold-lt:#f0c060;--white:#ffffff;--ink:#1a2a1b;--body:#3a4f3c;--muted:#7a927c;--line:rgba(42,92,46,0.13)}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;background:var(--parchment);color:var(--body);overflow-x:hidden}
+
+/* LOADER */
+#loader{position:fixed;inset:0;background:var(--earth);z-index:9999;display:flex;align-items:center;justify-content:center;transition:opacity 0.6s,visibility 0.6s}
+#loader.gone{opacity:0;visibility:hidden}
+.loader-inner{text-align:center;animation:pulse 1.2s ease-in-out infinite}
+.loader-leaf{font-size:3rem;display:block;margin-bottom:12px}
+.loader-text{font-family:'Cormorant Garamond',serif;font-size:1.2rem;color:var(--gold-lt);letter-spacing:0.2em;text-transform:uppercase}
+@keyframes pulse{0%,100%{opacity:0.6;transform:scale(0.97)}50%{opacity:1;transform:scale(1)}}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:1000;height:70px;display:flex;align-items:center;justify-content:space-between;padding:0 6%;background:rgba(28,58,30,0.97);backdrop-filter:blur(16px);border-bottom:1px solid rgba(212,150,47,0.2);transition:height 0.3s}
+nav.scrolled{height:60px}
+.nav-brand{display:flex;align-items:center;gap:11px;text-decoration:none}
+.brand-emblem{width:40px;height:40px;border-radius:50%;background:linear-gradient(135deg,var(--amber),var(--gold-lt));display:flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond',serif;font-size:1.3rem;font-weight:700;color:var(--earth);flex-shrink:0}
+.brand-name b{display:block;font-family:'Cormorant Garamond',serif;font-size:1.15rem;font-weight:600;line-height:1;letter-spacing:0.02em;color:var(--white)}
+.brand-name small{font-size:0.6rem;font-weight:300;letter-spacing:0.18em;text-transform:uppercase;color:var(--gold-lt);opacity:0.85}
+.nav-links{display:flex;align-items:center;gap:28px;list-style:none}
+.nav-links a{color:rgba(255,255,255,0.75);text-decoration:none;font-size:0.88rem;font-weight:400;transition:color 0.2s}
+.nav-links a:hover{color:var(--gold-lt)}
+.nav-cta{background:linear-gradient(135deg,var(--amber),var(--gold))!important;color:var(--earth)!important;font-weight:600!important;padding:9px 22px;border-radius:50px}
+.hamburger{display:none;background:none;border:none;cursor:pointer;flex-direction:column;gap:5px;padding:4px}
+.hamburger span{display:block;width:22px;height:2px;background:var(--white);border-radius:2px}
+.mobile-menu{display:none;position:fixed;top:70px;left:0;right:0;background:var(--earth);padding:24px 6%;z-index:999;border-bottom:1px solid rgba(212,150,47,0.2)}
+.mobile-menu.open{display:block}
+.mobile-menu a{display:block;color:rgba(255,255,255,0.8);text-decoration:none;font-size:0.95rem;padding:12px 0;border-bottom:1px solid rgba(255,255,255,0.08)}
+
+/* HERO */
+#hero{min-height:100vh;position:relative;display:flex;align-items:center;background:var(--earth);overflow:hidden}
+.hero-texture{position:absolute;inset:0;background-image:url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%234a8c50' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/svg%3E")}
+.hero-glow{position:absolute;top:-20%;right:-15%;width:75vw;height:75vw;background:radial-gradient(ellipse,rgba(74,140,80,0.18) 0%,transparent 65%);pointer-events:none}
+.hero-glow2{position:absolute;bottom:-30%;left:-10%;width:55vw;height:55vw;background:radial-gradient(ellipse,rgba(192,124,42,0.1) 0%,transparent 65%);pointer-events:none}
+.hero-content{position:relative;z-index:2;padding:140px 6% 80px;max-width:720px}
+.hero-eyebrow{display:inline-flex;align-items:center;gap:10px;background:rgba(212,150,47,0.12);border:1px solid rgba(212,150,47,0.3);color:var(--gold-lt);font-size:0.72rem;font-weight:500;letter-spacing:0.2em;text-transform:uppercase;padding:7px 18px;border-radius:50px;margin-bottom:32px;animation:fadeUp 0.9s ease both}
+.hero-eyebrow::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--gold-lt);animation:blink 2s ease-in-out infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:0.3}}
+h1{font-family:'Cormorant Garamond',serif;font-size:clamp(3rem,7vw,5.2rem);font-weight:700;line-height:1.02;color:var(--white);margin-bottom:8px;animation:fadeUp 0.9s 0.1s ease both}
+h1 .accent{color:var(--gold-lt);display:block}
+.hero-tagline{font-family:'Cormorant Garamond',serif;font-size:clamp(1.1rem,2.5vw,1.55rem);font-weight:400;font-style:italic;color:rgba(255,255,255,0.48);margin-bottom:28px;animation:fadeUp 0.9s 0.2s ease both}
+.hero-desc{font-size:1.02rem;font-weight:300;color:rgba(255,255,255,0.68);line-height:1.85;max-width:560px;margin-bottom:44px;animation:fadeUp 0.9s 0.3s ease both}
+.hero-btns{display:flex;gap:14px;flex-wrap:wrap;animation:fadeUp 0.9s 0.4s ease both}
+.btn-gold{display:inline-flex;align-items:center;gap:8px;background:linear-gradient(135deg,var(--amber),var(--gold));color:var(--earth);font-weight:600;font-size:0.95rem;padding:15px 34px;border-radius:50px;text-decoration:none;transition:transform 0.2s,box-shadow 0.2s;box-shadow:0 8px 28px rgba(192,124,42,0.35)}
+.btn-gold:hover{transform:translateY(-2px);box-shadow:0 14px 36px rgba(192,124,42,0.45)}
+.btn-ghost{display:inline-flex;align-items:center;gap:8px;background:transparent;color:rgba(255,255,255,0.85);border:1.5px solid rgba(255,255,255,0.3);font-size:0.95rem;padding:14px 30px;border-radius:50px;text-decoration:none;transition:all 0.2s}
+.btn-ghost:hover{border-color:var(--gold-lt);background:rgba(212,150,47,0.1);color:var(--gold-lt)}
+.hero-floater{position:absolute;right:6%;bottom:10%;z-index:2;display:flex;flex-direction:column;gap:14px;animation:fadeUp 1s 0.5s ease both}
+.stat-pill{display:flex;align-items:center;gap:14px;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);backdrop-filter:blur(8px);border-radius:16px;padding:14px 22px}
+.stat-pill .num{font-family:'Cormorant Garamond',serif;font-size:1.8rem;font-weight:700;color:var(--gold-lt);line-height:1}
+.stat-pill .lbl{font-size:0.75rem;font-weight:400;color:rgba(255,255,255,0.55);line-height:1.4}
+.hero-scroll{position:absolute;bottom:32px;left:6%;display:flex;align-items:center;gap:10px;color:rgba(255,255,255,0.3);font-size:0.72rem;letter-spacing:0.14em;text-transform:uppercase;animation:fadeUp 1s 0.8s ease both}
+.scroll-line{width:36px;height:1px;background:rgba(255,255,255,0.2);position:relative;overflow:hidden}
+.scroll-line::after{content:'';position:absolute;left:-100%;top:0;width:100%;height:100%;background:var(--gold-lt);animation:scan 2s ease-in-out infinite}
+@keyframes scan{0%{left:-100%}100%{left:100%}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+
+/* TICKER */
+.ticker{background:var(--forest);padding:13px 0;overflow:hidden;border-top:1px solid rgba(74,140,80,0.25);border-bottom:1px solid rgba(74,140,80,0.25)}
+.ticker-track{display:flex;white-space:nowrap;animation:tickerAnim 24s linear infinite}
+.ticker-track:hover{animation-play-state:paused}
+.ticker-item{display:inline-flex;align-items:center;gap:8px;padding:0 36px;font-size:0.78rem;font-weight:500;letter-spacing:0.14em;text-transform:uppercase;color:rgba(255,255,255,0.65)}
+.ticker-item b{color:var(--gold-lt)}
+.ticker-dot{width:4px;height:4px;border-radius:50%;background:var(--moss);flex-shrink:0}
+@keyframes tickerAnim{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* SECTIONS */
+section{padding:100px 6%}
+.tag{display:inline-block;font-size:0.7rem;font-weight:600;letter-spacing:0.2em;text-transform:uppercase;color:var(--moss);margin-bottom:14px}
+h2{font-family:'Cormorant Garamond',serif;font-size:clamp(2rem,4.5vw,3.1rem);font-weight:700;line-height:1.15;color:var(--ink);margin-bottom:18px}
+h2 em{color:var(--forest);font-style:normal}
+.lead{font-size:1.02rem;font-weight:300;color:var(--muted);line-height:1.85;max-width:540px}
+.section-hd{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-bottom:60px;flex-wrap:wrap}
+
+/* ABOUT */
+#about{background:var(--white);display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+.about-art{position:relative}
+.about-card-main{background:linear-gradient(145deg,#d4edda,#b8dfc0);border-radius:24px;padding:50px 40px;min-height:380px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;position:relative;overflow:hidden}
+.about-emoji{font-size:6rem;animation:float 5s ease-in-out infinite;position:relative;z-index:1}
+@keyframes float{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-14px) rotate(2deg)}}
+.about-caption{font-family:'Cormorant Garamond',serif;font-size:1.15rem;color:var(--forest);font-weight:600;margin-top:16px;position:relative;z-index:1}
+.about-badge{position:absolute;top:-14px;left:22px;background:var(--amber);color:var(--white);font-size:0.72rem;font-weight:600;padding:8px 16px;border-radius:8px;letter-spacing:0.06em;box-shadow:0 6px 20px rgba(192,124,42,0.35)}
+.about-badge2{position:absolute;bottom:-14px;right:22px;background:var(--white);border:1.5px solid var(--line);color:var(--forest);font-size:0.78rem;font-weight:600;padding:9px 16px;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,0.08)}
+.apoints{display:flex;flex-direction:column;gap:16px;margin-top:32px}
+.apoint{display:flex;gap:15px;align-items:flex-start;padding:18px 20px;border-radius:14px;border:1px solid var(--line);background:var(--parchment);transition:box-shadow 0.25s,transform 0.25s}
+.apoint:hover{box-shadow:0 10px 30px rgba(42,92,46,0.1);transform:translateX(4px)}
+.apoint-ic{width:42px;height:42px;border-radius:12px;background:linear-gradient(135deg,var(--earth),var(--forest));display:flex;align-items:center;justify-content:center;font-size:1.2rem;flex-shrink:0}
+.apoint h4{font-size:0.94rem;font-weight:600;color:var(--ink);margin-bottom:4px}
+.apoint p{font-size:0.83rem;color:var(--muted);line-height:1.65}
+
+/* PRODUCTS */
+#products{background:var(--parchment)}
+.prod-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.prod-card{background:var(--white);border-radius:22px;border:1px solid var(--line);overflow:hidden;transition:transform 0.3s,box-shadow 0.3s}
+.prod-card:hover{transform:translateY(-8px);box-shadow:0 24px 56px rgba(42,92,46,0.13)}
+.prod-vis{height:196px;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.prod-vis .pe{font-size:5.5rem;transition:transform 0.3s}
+.prod-card:hover .pe{transform:scale(1.12)}
+.pv1{background:linear-gradient(135deg,#e0f2e5,#c5e0cc)}
+.pv2{background:linear-gradient(135deg,#e8f5fb,#c8e5f0)}
+.pv3{background:linear-gradient(135deg,#f5f0e8,#e8dcc8)}
+.prod-body{padding:26px 26px 28px}
+.prod-chip{display:inline-block;background:rgba(74,140,80,0.1);color:var(--moss);font-size:0.67rem;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;padding:4px 12px;border-radius:20px;margin-bottom:11px}
+.prod-body h3{font-family:'Cormorant Garamond',serif;font-size:1.4rem;font-weight:700;color:var(--ink);margin-bottom:9px;line-height:1.2}
+.prod-body p{font-size:0.86rem;color:var(--muted);line-height:1.75;margin-bottom:16px}
+.prod-specs{display:flex;flex-direction:column;gap:7px;margin-bottom:18px;padding:14px;background:var(--parchment);border-radius:12px}
+.spec-row{display:flex;justify-content:space-between;font-size:0.81rem}
+.spec-row span:first-child{color:var(--muted)}
+.spec-row span:last-child{color:var(--ink);font-weight:500}
+.prod-enq{display:inline-flex;align-items:center;gap:6px;font-size:0.84rem;font-weight:600;color:var(--forest);text-decoration:none;border-bottom:1.5px solid rgba(42,92,46,0.25);padding-bottom:2px;transition:gap 0.2s,border-color 0.2s}
+.prod-enq:hover{gap:12px;border-color:var(--forest)}
+
+/* PROCESS */
+#process{background:var(--white)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;position:relative}
+.steps::before{content:'';position:absolute;top:36px;left:calc(12.5% + 20px);right:calc(12.5% + 20px);height:2px;background:linear-gradient(90deg,var(--sage),var(--moss));z-index:0}
+.step{text-align:center;padding:0 20px;position:relative;z-index:1}
+.step-num{width:72px;height:72px;border-radius:50%;background:linear-gradient(135deg,var(--earth),var(--forest));color:var(--white);font-family:'Cormorant Garamond',serif;font-size:1.8rem;font-weight:700;display:flex;align-items:center;justify-content:center;margin:0 auto 20px;border:4px solid var(--parchment);box-shadow:0 8px 24px rgba(42,92,46,0.2)}
+.step h4{font-size:0.94rem;font-weight:600;color:var(--ink);margin-bottom:8px}
+.step p{font-size:0.83rem;color:var(--muted);line-height:1.7}
+
+/* WHY US */
+#why{background:linear-gradient(160deg,var(--earth) 0%,#1f4a23 100%);position:relative;overflow:hidden}
+#why::before{content:'';position:absolute;inset:0;background-image:url("data:image/svg+xml,%3Csvg width='40' height='40' viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%234a8c50' fill-opacity='0.05'%3E%3Ccircle cx='20' cy='20' r='1.5'/%3E%3C/g%3E%3C/svg%3E")}
+#why .tag{color:var(--gold-lt)}
+#why h2{color:var(--white)}
+#why h2 em{color:var(--gold-lt)}
+#why .lead{color:rgba(255,255,255,0.6)}
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.why-card{padding:30px 26px;border-radius:18px;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.09);transition:background 0.3s,transform 0.3s}
+.why-card:hover{background:rgba(255,255,255,0.09);transform:translateY(-4px)}
+.why-icon{font-size:2rem;display:block;margin-bottom:15px}
+.why-card h4{font-size:0.98rem;font-weight:600;color:var(--white);margin-bottom:9px}
+.why-card p{font-size:0.84rem;color:rgba(255,255,255,0.57);line-height:1.75}
+
+/* CERTS */
+#certs{background:var(--parchment);text-align:center}
+#certs .section-hd{flex-direction:column;align-items:center}
+#certs .lead{margin:0 auto}
+.certs-row{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:16px}
+.cert{display:flex;align-items:center;gap:10px;background:var(--white);border:1.5px solid var(--line);padding:13px 22px;border-radius:14px;font-size:0.87rem;font-weight:500;color:var(--ink);transition:border-color 0.2s,box-shadow 0.2s}
+.cert:hover{border-color:var(--moss);box-shadow:0 6px 18px rgba(42,92,46,0.1)}
+.cert span:first-child{font-size:1.3rem}
+
+/* MARKETS */
+#markets{background:var(--white)}
+.mkts-wrap{display:grid;grid-template-columns:1.2fr 0.8fr;gap:60px;align-items:center}
+.mkt-visual{background:linear-gradient(145deg,#e8f5ee,#d4eddc);border-radius:22px;padding:40px;min-height:320px;display:flex;align-items:center;justify-content:center}
+.mkt-list h3{font-family:'Cormorant Garamond',serif;font-size:1.7rem;font-weight:700;color:var(--ink);margin-bottom:22px}
+.mkt-item{display:flex;align-items:center;gap:11px;padding:12px 0;border-bottom:1px solid var(--line);font-size:0.91rem;color:var(--body)}
+.mkt-item:last-child{border:none}
+.mkt-dot{width:9px;height:9px;border-radius:50%;background:var(--moss);flex-shrink:0}
+.mkt-item .flag{margin-left:auto;font-size:1rem}
+
+/* CONTACT */
+#contact{background:var(--forest)}
+#contact .tag{color:var(--gold-lt)}
+#contact h2{color:var(--white)}
+#contact h2 em{color:var(--gold-lt)}
+.contact-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:70px;align-items:start}
+.cinfo-desc{font-size:1rem;font-weight:300;color:rgba(255,255,255,0.7);line-height:1.85;margin-bottom:38px}
+.cdetail{display:flex;gap:14px;align-items:flex-start;margin-bottom:20px}
+.cd-ic{width:46px;height:46px;border-radius:14px;background:rgba(255,255,255,0.1);display:flex;align-items:center;justify-content:center;font-size:1.25rem;flex-shrink:0}
+.cd-tx span{display:block;font-size:0.67rem;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;color:var(--gold-lt);margin-bottom:5px}
+.cd-tx a,.cd-tx p{color:rgba(255,255,255,0.82);text-decoration:none;font-size:0.93rem;line-height:1.5}
+.cd-tx a:hover{color:var(--gold-lt)}
+.wa-btn{display:inline-flex;align-items:center;gap:10px;background:#25d366;color:var(--white);font-weight:600;font-size:0.95rem;padding:14px 30px;border-radius:50px;text-decoration:none;margin-top:10px;transition:transform 0.2s,box-shadow 0.2s}
+.wa-btn:hover{transform:translateY(-2px);box-shadow:0 10px 28px rgba(37,211,102,0.4)}
+.cform{background:var(--white);border-radius:22px;padding:38px 34px}
+.cform h3{font-family:'Cormorant Garamond',serif;font-size:1.4rem;font-weight:700;color:var(--ink);margin-bottom:26px}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.fg{margin-bottom:15px}
+.fg label{display:block;font-size:0.78rem;font-weight:500;color:var(--body);margin-bottom:7px;letter-spacing:0.04em}
+.fg input,.fg select,.fg textarea{width:100%;padding:12px 14px;border:1.5px solid rgba(42,92,46,0.15);border-radius:11px;font-family:'DM Sans',sans-serif;font-size:0.9rem;color:var(--body);background:var(--parchment);outline:none;transition:border-color 0.2s,box-shadow 0.2s}
+.fg input:focus,.fg select:focus,.fg textarea:focus{border-color:var(--moss);box-shadow:0 0 0 3px rgba(74,140,80,0.12)}
+.fg textarea{resize:vertical;min-height:100px}
+.fsub{width:100%;padding:14px;border:none;border-radius:12px;background:linear-gradient(135deg,var(--earth),var(--forest));color:var(--white);font-family:'DM Sans',sans-serif;font-size:1rem;font-weight:600;cursor:pointer;transition:transform 0.2s,box-shadow 0.2s}
+.fsub:hover{transform:translateY(-2px);box-shadow:0 10px 28px rgba(28,58,30,0.35)}
+.fok{display:none;margin-top:14px;padding:14px;background:#e8f5ee;border:1px solid var(--moss);border-radius:10px;color:var(--forest);font-size:0.88rem;font-weight:500;text-align:center;line-height:1.6}
+
+/* FOOTER */
+footer{background:var(--ink);color:rgba(255,255,255,0.5);padding:56px 6% 28px}
+.ft{display:grid;grid-template-columns:2fr 1fr 1fr;gap:50px;padding-bottom:44px;border-bottom:1px solid rgba(255,255,255,0.08);margin-bottom:28px}
+.ft-brand p{font-size:0.86rem;line-height:1.8;margin-top:16px;max-width:300px}
+.ft-col h4{font-size:0.7rem;font-weight:600;letter-spacing:0.18em;text-transform:uppercase;color:var(--gold-lt);margin-bottom:18px}
+.ft-col ul{list-style:none;display:flex;flex-direction:column;gap:10px}
+.ft-col ul a{color:rgba(255,255,255,0.5);text-decoration:none;font-size:0.87rem;transition:color 0.2s}
+.ft-col ul a:hover{color:var(--gold-lt)}
+.ft-bottom{display:flex;justify-content:space-between;align-items:center;font-size:0.8rem;flex-wrap:wrap;gap:12px}
+.ft-bottom a{color:rgba(255,255,255,0.35);text-decoration:none}
+.iec-badge{background:rgba(212,150,47,0.1);border:1px solid rgba(212,150,47,0.25);color:var(--gold-lt);font-size:0.7rem;padding:5px 14px;border-radius:20px;display:inline-block;margin-top:16px}
+
+/* FLOAT WA */
+.float-wa{position:fixed;bottom:26px;right:26px;z-index:999;width:56px;height:56px;border-radius:50%;background:#25d366;display:flex;align-items:center;justify-content:center;text-decoration:none;box-shadow:0 8px 24px rgba(37,211,102,0.45);transition:transform 0.2s;animation:bounce 3s ease-in-out 2s infinite}
+.float-wa:hover{transform:scale(1.1);animation:none}
+@keyframes bounce{0%,90%,100%{transform:scale(1)}95%{transform:scale(1.08)}}
+
+/* REVEAL */
+.reveal{opacity:0;transform:translateY(32px);transition:opacity 0.75s ease,transform 0.75s ease}
+.reveal.in{opacity:1;transform:translateY(0)}
+
+/* RESPONSIVE */
+@media(max-width:960px){
+  .prod-grid{grid-template-columns:1fr 1fr}
+  #about{grid-template-columns:1fr;gap:40px}
+  .contact-grid{grid-template-columns:1fr;gap:40px}
+  .mkts-wrap{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr 1fr;gap:40px}
+  .steps::before{display:none}
+  .why-grid{grid-template-columns:1fr 1fr}
+  .ft{grid-template-columns:1fr 1fr}
+  .hero-floater{position:static;flex-direction:row;flex-wrap:wrap;margin-top:48px}
+}
+@media(max-width:640px){
+  .nav-links{display:none}
+  .hamburger{display:flex}
+  section{padding:72px 5%}
+  h1{font-size:2.6rem}
+  .prod-grid{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .why-grid{grid-template-columns:1fr}
+  .frow{grid-template-columns:1fr}
+  .ft{grid-template-columns:1fr}
+  .hero-floater{flex-direction:column}
+  .hero-content{padding:130px 5% 60px}
+}
+</style>
+</head>
+<body>
+
+<!-- LOADER -->
+<div id="loader">
+  <div class="loader-inner">
+    <span class="loader-leaf">🌿</span>
+    <span class="loader-text">Rajeshwari Global</span>
+  </div>
+</div>
+
+<!-- FLOAT WA -->
+<a class="float-wa" href="https://wa.me/919080653388?text=Hello%20Rajeshwari%20Global%2C%20I%20am%20interested%20in%20your%20cocopeat%20products." target="_blank" title="Chat on WhatsApp">
+  <svg width="26" height="26" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<!-- NAV -->
+<nav id="mainNav">
+  <a class="nav-brand" href="#hero">
+    <div class="brand-emblem">R</div>
+    <div class="brand-name">
+      <b>Rajeshwari Global</b>
+      <small>Cocopeat &amp; Coir Exports</small>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#products">Products</a></li>
+    <li><a href="#why">Why Us</a></li>
+    <li><a href="#markets">Markets</a></li>
+    <li><a href="#contact" class="nav-cta">Get Quote</a></li>
+  </ul>
+  <button class="hamburger" onclick="toggleMenu()"><span></span><span></span><span></span></button>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about" onclick="closeMenu()">About Us</a>
+  <a href="#products" onclick="closeMenu()">Products</a>
+  <a href="#why" onclick="closeMenu()">Why Us</a>
+  <a href="#markets" onclick="closeMenu()">Markets</a>
+  <a href="#contact" onclick="closeMenu()" style="color:var(--gold-lt);font-weight:600">📋 Get a Quote</a>
+</div>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-texture"></div>
+  <div class="hero-glow"></div>
+  <div class="hero-glow2"></div>
+  <div class="hero-content">
+    <div class="hero-eyebrow">Sathyamangalam, Tamil Nadu · India</div>
+    <h1>Premium Cocopeat
+      <span class="accent">&amp; Coir Exports</span>
+    </h1>
+    <p class="hero-tagline">"Pure Coir. Global Reach."</p>
+    <p class="hero-desc">Rajeshwari Global supplies world-class cocopeat blocks, briquettes, and coir grow bags — sourced from Tamil Nadu's finest coconut belt — to horticulture businesses and importers across 25+ countries.</p>
+    <div class="hero-btns">
+      <a href="#contact" class="btn-gold">📋 Request a Quote</a>
+      <a href="#products" class="btn-ghost">View Products →</a>
+    </div>
+  </div>
+  <div class="hero-floater">
+    <div class="stat-pill"><div class="num">25+</div><div class="lbl">Countries<br/>Served</div></div>
+    <div class="stat-pill"><div class="num">100%</div><div class="lbl">Quality<br/>Certified</div></div>
+    <div class="stat-pill"><div class="num">FCL</div><div class="lbl">Bulk &amp; LCL<br/>Shipments</div></div>
+  </div>
+  <div class="hero-scroll">
+    <div class="scroll-line"></div>
+    <span>Scroll to explore</span>
+  </div>
+</section>
+
+<!-- TICKER -->
+<div class="ticker">
+  <div class="ticker-track">
+    <span class="ticker-item"><div class="ticker-dot"></div><b>5 Kg Cocopeat Blocks</b></span>
+    <span class="ticker-item"><div class="ticker-dot"></div>650g Briquettes</span>
+    <span class="ticker-item"><div class="ticker-dot"></div><b>Coir Pith Grow Bags</b></span>
+    <span class="ticker-item"><div class="ticker-dot"></div>Low EC · Low pH</span>
+    <span class="ticker-item"><div class="ticker-dot"></div><b>OMRI Listed Organic</b></span>
+    <span class="ticker-item"><div class="ticker-dot"></div>OEM &amp; Custom Packing</span>
+    <span class="ticker-item"><div class="ticker-dot"></div><b>FCL &amp; LCL Shipments</b></span>
+    <span class="ticker-item"><div class="ticker-dot"></div>APEDA Registered · Tamil Nadu</span>
+    <span class="ticker-item"><div class="ticker-dot"></div><b>5 Kg Cocopeat Blocks</b></span>
+    <span class="ticker-item"><div class="ticker-dot"></div>650g Briquettes</span>
+    <span class="ticker-item"><div class="ticker-dot"></div><b>Coir Pith Grow Bags</b></span>
+    <span class="ticker-item"><div class="ticker-dot"></div>Low EC · Low pH</span>
+    <span class="ticker-item"><div class="ticker-dot"></div><b>OMRI Listed Organic</b></span>
+    <span class="ticker-item"><div class="ticker-dot"></div>OEM &amp; Custom Packing</span>
+    <span class="ticker-item"><div class="ticker-dot"></div><b>FCL &amp; LCL Shipments</b></span>
+    <span class="ticker-item"><div class="ticker-dot"></div>APEDA Registered · Tamil Nadu</span>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="about-art reveal">
+    <div class="about-card-main">
+      <div class="about-emoji">🥥</div>
+      <p class="about-caption">From Tamil Nadu's Coconut Belt<br/>to the World</p>
+    </div>
+    <div class="about-badge">✦ Sathyamangalam, Erode</div>
+    <div class="about-badge2">🌍 25+ Export Countries</div>
+    <div class="apoints" style="margin-top:28px">
+      <div class="apoint">
+        <div class="apoint-ic">🏭</div>
+        <div><h4>Own Processing Facility</h4><p>Modern washing, grading, and compression unit in Sathyamangalam, Erode district.</p></div>
+      </div>
+      <div class="apoint">
+        <div class="apoint-ic">📦</div>
+        <div><h4>OEM &amp; Custom Packaging</h4><p>Your brand, your label. We produce under buyer specifications with flexible MOQ.</p></div>
+      </div>
+    </div>
+  </div>
+  <div class="reveal" style="transition-delay:0.15s">
+    <div class="tag">About Rajeshwari Global</div>
+    <h2>Rooted in Coir.<br/><em>Reaching the Globe.</em></h2>
+    <p class="lead">We are a dedicated cocopeat and coir product exporter based in Sathyamangalam, Erode, Tamil Nadu — the heart of India's coconut belt. With direct farm sourcing, strict quality control, and seamless export logistics, we help horticulture businesses worldwide grow better.</p>
+    <div class="apoints" style="margin-top:30px">
+      <div class="apoint">
+        <div class="apoint-ic">🔬</div>
+        <div><h4>Lab-Tested Every Batch</h4><p>EC, pH, moisture, and microbial testing done before every shipment. COA provided.</p></div>
+      </div>
+      <div class="apoint">
+        <div class="apoint-ic">🚢</div>
+        <div><h4>Smooth Export Logistics</h4><p>Shipments from Chennai, Tuticorin &amp; Cochin ports. Full documentation provided.</p></div>
+      </div>
+      <div class="apoint">
+        <div class="apoint-ic">🤝</div>
+        <div><h4>Direct Exporter — No Middlemen</h4><p>Buy straight from the source. Best pricing with long-term partnership focus.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section id="products">
+  <div class="section-hd reveal">
+    <div>
+      <div class="tag">Our Products</div>
+      <h2>What We <em>Export</em></h2>
+    </div>
+    <p class="lead" style="max-width:340px;font-size:0.95rem">Every batch is tested and certified. Custom sizes &amp; OEM available.</p>
+  </div>
+  <div class="prod-grid">
+    <div class="prod-card reveal">
+      <div class="prod-vis pv1"><span class="pe">🧱</span></div>
+      <div class="prod-body">
+        <div class="prod-chip">Cocopeat Block</div>
+        <h3>5 Kg Cocopeat Block</h3>
+        <p>Our bestselling export product. Compressed block that expands to 75–80 litres of premium coir growing media when hydrated.</p>
+        <div class="prod-specs">
+          <div class="spec-row"><span>Weight</span><span>5 Kg ± 0.2 Kg</span></div>
+          <div class="spec-row"><span>Expansion</span><span>75–80 Litres</span></div>
+          <div class="spec-row"><span>EC</span><span>&lt; 0.5 mS/cm</span></div>
+          <div class="spec-row"><span>pH</span><span>5.5 – 6.8</span></div>
+          <div class="spec-row"><span>Moisture</span><span>&lt; 18%</span></div>
+        </div>
+        <a href="#contact" class="prod-enq">Enquire Now →</a>
+      </div>
+    </div>
+    <div class="prod-card reveal" style="transition-delay:0.1s">
+      <div class="prod-vis pv2"><span class="pe">🔷</span></div>
+      <div class="prod-body">
+        <div class="prod-chip">Briquette</div>
+        <h3>650g Cocopeat Briquette</h3>
+        <p>Compact and retail-friendly. Perfect for home gardening and B2C markets. Expands to 8–10 litres with water.</p>
+        <div class="prod-specs">
+          <div class="spec-row"><span>Weight</span><span>650g ± 20g</span></div>
+          <div class="spec-row"><span>Expansion</span><span>8–10 Litres</span></div>
+          <div class="spec-row"><span>EC</span><span>&lt; 0.5 mS/cm</span></div>
+          <div class="spec-row"><span>pH</span><span>5.5 – 6.8</span></div>
+          <div class="spec-row"><span>Packing</span><span>Shrink / Custom label</span></div>
+        </div>
+        <a href="#contact" class="prod-enq">Enquire Now →</a>
+      </div>
+    </div>
+    <div class="prod-card reveal" style="transition-delay:0.2s">
+      <div class="prod-vis pv3"><span class="pe">🌱</span></div>
+      <div class="prod-body">
+        <div class="prod-chip">Grow Bag</div>
+        <h3>Coir Pith Grow Bags</h3>
+        <p>Pre-filled, buffered coir pith grow bags for professional hydroponics, strawberry, and vegetable cultivation.</p>
+        <div class="prod-specs">
+          <div class="spec-row"><span>Sizes</span><span>25L / 40L / Custom</span></div>
+          <div class="spec-row"><span>EC</span><span>&lt; 1.0 mS/cm (buffered)</span></div>
+          <div class="spec-row"><span>pH</span><span>5.8 – 6.5</span></div>
+          <div class="spec-row"><span>Type</span><span>Washed &amp; Buffered</span></div>
+          <div class="spec-row"><span>Slits</span><span>Pre-cut or plain</span></div>
+        </div>
+        <a href="#contact" class="prod-enq">Enquire Now →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section id="process">
+  <div class="section-hd reveal">
+    <div>
+      <div class="tag">How We Work</div>
+      <h2>From Farm to <em>Your Doorstep</em></h2>
+    </div>
+    <p class="lead" style="max-width:340px;font-size:0.95rem">Simple, transparent, reliable — our 4-step export process.</p>
+  </div>
+  <div class="steps reveal">
+    <div class="step">
+      <div class="step-num">1</div>
+      <h4>Enquiry &amp; Quote</h4>
+      <p>Share your product, quantity, and destination. We respond with a competitive quote within 24 hours.</p>
+    </div>
+    <div class="step">
+      <div class="step-num">2</div>
+      <h4>Sample &amp; Approval</h4>
+      <p>We dispatch lab-tested samples for your approval before confirming the bulk order.</p>
+    </div>
+    <div class="step">
+      <div class="step-num">3</div>
+      <h4>Production &amp; QC</h4>
+      <p>Bulk produced at our facility with full quality testing and custom packing as required.</p>
+    </div>
+    <div class="step">
+      <div class="step-num">4</div>
+      <h4>Shipment &amp; Docs</h4>
+      <p>FCL/LCL dispatched with COA, phytosanitary, invoice, packing list, and all export documents.</p>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section id="why">
+  <div class="section-hd reveal">
+    <div>
+      <div class="tag">Why Choose Us</div>
+      <h2>The Rajeshwari<br/><em>Advantage</em></h2>
+    </div>
+    <p class="lead">We are not just a supplier — we are your dedicated coir export partner from Tamil Nadu.</p>
+  </div>
+  <div class="why-grid">
+    <div class="why-card reveal"><span class="why-icon">🌿</span><h4>Direct Farm Sourcing</h4><p>Cocopeat sourced from our network in Erode &amp; Coimbatore districts — consistent quality, no intermediaries.</p></div>
+    <div class="why-card reveal" style="transition-delay:0.08s"><span class="why-icon">🔬</span><h4>Batch-Level Quality Testing</h4><p>Every batch is tested for EC, pH, moisture, and weed seeds before packing. COA provided with each shipment.</p></div>
+    <div class="why-card reveal" style="transition-delay:0.16s"><span class="why-icon">📦</span><h4>OEM / White Label</h4><p>Manufacture and pack under your brand. Custom label, custom size, custom packing material — all available.</p></div>
+    <div class="why-card reveal" style="transition-delay:0.08s"><span class="why-icon">🚢</span><h4>Multi-Port Logistics</h4><p>Shipments from Chennai, Tuticorin, and Cochin. FCL &amp; LCL options with full documentation support.</p></div>
+    <div class="why-card reveal" style="transition-delay:0.16s"><span class="why-icon">💬</span><h4>Dedicated Support</h4><p>Direct WhatsApp &amp; email support on +91 90806 53388. You speak directly with our export team.</p></div>
+    <div class="why-card reveal" style="transition-delay:0.24s"><span class="why-icon">💰</span><h4>Competitive Pricing</h4><p>Best FOB / CIF pricing from South India with flexible payment terms for regular customers.</p></div>
+  </div>
+</section>
+
+<!-- CERTS -->
+<section id="certs">
+  <div class="section-hd reveal">
+    <div>
+      <div class="tag">Quality &amp; Compliance</div>
+      <h2>Certifications &amp; <em>Standards</em></h2>
+      <p class="lead">Our products meet international quality and phytosanitary requirements.</p>
+    </div>
+  </div>
+  <div class="certs-row reveal">
+    <div class="cert"><span>🏅</span> APEDA Registered</div>
+    <div class="cert"><span>🌿</span> OMRI Listed (Organic)</div>
+    <div class="cert"><span>✅</span> FSSAI Certified</div>
+    <div class="cert"><span>🛡️</span> Phytosanitary Certificate</div>
+    <div class="cert"><span>📋</span> ISO 9001:2015</div>
+    <div class="cert"><span>🚢</span> IEC Registered</div>
+    <div class="cert"><span>🧪</span> COA with Every Batch</div>
+  </div>
+</section>
+
+<!-- MARKETS -->
+<section id="markets">
+  <div class="section-hd reveal">
+    <div>
+      <div class="tag">Global Reach</div>
+      <h2>Our Export <em>Markets</em></h2>
+    </div>
+    <p class="lead">Delivering Tamil Nadu's finest cocopeat to horticulture businesses worldwide.</p>
+  </div>
+  <div class="mkts-wrap reveal">
+    <div class="mkt-visual">
+      <svg width="280" height="280" viewBox="0 0 280 280" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <radialGradient id="globe" cx="40%" cy="35%" r="60%">
+            <stop offset="0%" stop-color="#4a8c50"/>
+            <stop offset="100%" stop-color="#1c3a1e"/>
+          </radialGradient>
+        </defs>
+        <circle cx="140" cy="140" r="120" fill="url(#globe)" opacity="0.9"/>
+        <circle cx="140" cy="140" r="120" fill="none" stroke="rgba(122,184,127,0.25)" stroke-width="1.5"/>
+        <ellipse cx="140" cy="140" rx="120" ry="30" fill="none" stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
+        <ellipse cx="140" cy="140" rx="120" ry="66" fill="none" stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
+        <ellipse cx="140" cy="140" rx="120" ry="100" fill="none" stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
+        <line x1="140" y1="20" x2="140" y2="260" stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
+        <line x1="65" y1="25" x2="215" y2="255" stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
+        <line x1="215" y1="25" x2="65" y2="255" stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
+        <!-- landmasses -->
+        <ellipse cx="118" cy="108" rx="40" ry="24" fill="rgba(122,184,127,0.3)"/>
+        <ellipse cx="165" cy="102" rx="50" ry="22" fill="rgba(122,184,127,0.28)"/>
+        <ellipse cx="118" cy="158" rx="32" ry="38" fill="rgba(122,184,127,0.26)"/>
+        <ellipse cx="78" cy="136" rx="32" ry="48" fill="rgba(122,184,127,0.2)"/>
+        <ellipse cx="197" cy="188" rx="24" ry="14" fill="rgba(122,184,127,0.24)"/>
+        <!-- India -->
+        <ellipse cx="174" cy="148" rx="14" ry="17" fill="#d4962f" opacity="0.9"/>
+        <!-- dots -->
+        <circle cx="112" cy="95" r="5" fill="#f0c060" stroke="white" stroke-width="1.5"/>
+        <circle cx="94" cy="112" r="5" fill="#f0c060" stroke="white" stroke-width="1.5"/>
+        <circle cx="158" cy="126" r="5" fill="#f0c060" stroke="white" stroke-width="1.5"/>
+        <circle cx="80" cy="138" r="5" fill="#f0c060" stroke="white" stroke-width="1.5"/>
+        <circle cx="196" cy="188" r="5" fill="#f0c060" stroke="white" stroke-width="1.5"/>
+        <!-- lines -->
+        <line x1="174" y1="148" x2="112" y2="95" stroke="rgba(240,192,96,0.4)" stroke-width="1.2" stroke-dasharray="4,3"/>
+        <line x1="174" y1="148" x2="94" y2="112" stroke="rgba(240,192,96,0.4)" stroke-width="1.2" stroke-dasharray="4,3"/>
+        <line x1="174" y1="148" x2="158" y2="126" stroke="rgba(240,192,96,0.4)" stroke-width="1.2" stroke-dasharray="4,3"/>
+        <line x1="174" y1="148" x2="80" y2="138" stroke="rgba(240,192,96,0.4)" stroke-width="1.2" stroke-dasharray="4,3"/>
+        <line x1="174" y1="148" x2="196" y2="188" stroke="rgba(240,192,96,0.4)" stroke-width="1.2" stroke-dasharray="4,3"/>
+        <text x="180" y="155" font-size="9" fill="white" font-family="DM Sans,sans-serif" font-weight="600">India</text>
+      </svg>
+    </div>
+    <div class="mkt-list">
+      <h3>Key Destinations</h3>
+      <div class="mkt-item"><div class="mkt-dot"></div>Netherlands<span class="flag">🇳🇱</span></div>
+      <div class="mkt-item"><div class="mkt-dot"></div>United Kingdom<span class="flag">🇬🇧</span></div>
+      <div class="mkt-item"><div class="mkt-dot"></div>UAE &amp; Saudi Arabia<span class="flag">🇦🇪</span></div>
+      <div class="mkt-item"><div class="mkt-dot"></div>USA &amp; Canada<span class="flag">🇺🇸</span></div>
+      <div class="mkt-item"><div class="mkt-dot"></div>Australia<span class="flag">🇦🇺</span></div>
+      <div class="mkt-item"><div class="mkt-dot"></div>Malaysia &amp; Vietnam<span class="flag">🇲🇾</span></div>
+      <div class="mkt-item"><div class="mkt-dot"></div>Sri Lanka<span class="flag">🇱🇰</span></div>
+      <div class="mkt-item"><div class="mkt-dot"></div>+ 18 more countries<span class="flag">🌍</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="contact-grid">
+    <div class="reveal">
+      <div class="tag">Contact Us</div>
+      <h2>Start Your<br/><em>Export Enquiry</em></h2>
+      <p class="cinfo-desc">We welcome enquiries from importers, distributors, horticulture companies, and retailers worldwide. Share your requirement and we'll respond within 24 hours.</p>
+      <div class="cdetail">
+        <div class="cd-ic">📍</div>
+        <div class="cd-tx"><span>Address</span><p>Sathyamangalam, Erode – 638401<br/>Tamil Nadu, India</p></div>
+      </div>
+      <div class="cdetail">
+        <div class="cd-ic">📞</div>
+        <div class="cd-tx"><span>Phone / WhatsApp</span><a href="tel:+919080653388">+91 90806 53388</a></div>
+      </div>
+      <div class="cdetail">
+        <div class="cd-ic">✉️</div>
+        <div class="cd-tx"><span>Email</span><a href="mailto:rajeshwaritraders12@gmail.com">rajeshwaritraders12@gmail.com</a></div>
+      </div>
+      <div class="cdetail">
+        <div class="cd-ic">🌐</div>
+        <div class="cd-tx"><span>Website</span><a href="#">www.rajeshwariglobal.com</a></div>
+      </div>
+      <a class="wa-btn" href="https://wa.me/919080653388?text=Hello%20Rajeshwari%20Global%2C%20I%20am%20interested%20in%20cocopeat%20products." target="_blank">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        Chat on WhatsApp
+      </a>
+    </div>
+    <div class="cform reveal" style="transition-delay:0.15s">
+      <h3>📋 Send an Enquiry</h3>
+      <div class="frow">
+        <div class="fg"><label>Your Name *</label><input type="text" id="fn" placeholder="Full Name"/></div>
+        <div class="fg"><label>Company Name</label><input type="text" id="fc" placeholder="Your Company"/></div>
+      </div>
+      <div class="frow">
+        <div class="fg"><label>Email Address *</label><input type="email" id="fe" placeholder="your@email.com"/></div>
+        <div class="fg"><label>Phone / WhatsApp</label><input type="tel" id="fp" placeholder="+1 234 567 890"/></div>
+      </div>
+      <div class="fg">
+        <label>Country</label>
+        <select id="fco">
+          <option value="">Select Country</option>
+          <option>United States</option><option>United Kingdom</option>
+          <option>Netherlands</option><option>UAE</option>
+          <option>Saudi Arabia</option><option>Australia</option>
+          <option>Malaysia</option><option>Vietnam</option>
+          <option>Canada</option><option>Germany</option>
+          <option>Sri Lanka</option><option>Other</option>
+        </select>
+      </div>
+      <div class="fg">
+        <label>Product Required *</label>
+        <select id="fpr">
+          <option value="">Select Product</option>
+          <option>5 Kg Cocopeat Blocks</option>
+          <option>650g Cocopeat Briquettes</option>
+          <option>Coir Pith Grow Bags</option>
+          <option>Multiple Products</option>
+        </select>
+      </div>
+      <div class="fg"><label>Message / Quantity Required</label><textarea id="fm" placeholder="Please share your required quantity, destination port, packing preference, or any other details..."></textarea></div>
+      <button class="fsub" onclick="sendEnquiry()">Send Enquiry →</button>
+      <div class="fok" id="fok">✅ Thank you! We'll contact you within 24 hours.<br/>📞 +91 90806 53388 &nbsp;|&nbsp; ✉️ rajeshwaritraders12@gmail.com</div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="ft">
+    <div class="ft-brand">
+      <a class="nav-brand" href="#hero" style="text-decoration:none">
+        <div class="brand-emblem">R</div>
+        <div class="brand-name">
+          <b>Rajeshwari Global</b>
+          <small>Cocopeat &amp; Coir Exports</small>
+        </div>
+      </a>
+      <p>"Pure Coir. Global Reach." — Premium cocopeat blocks, briquettes, and coir grow bags exported from Sathyamangalam, Erode, Tamil Nadu, India.</p>
+      <div class="iec-badge">IEC Registered Exporter · APEDA</div>
+    </div>
+    <div class="ft-col">
+      <h4>Products</h4>
+      <ul>
+        <li><a href="#products">5 Kg Cocopeat Blocks</a></li>
+        <li><a href="#products">650g Briquettes</a></li>
+        <li><a href="#products">Coir Pith Grow Bags</a></li>
+        <li><a href="#contact">Custom / OEM Orders</a></li>
+      </ul>
+    </div>
+    <div class="ft-col">
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="tel:+919080653388">+91 90806 53388</a></li>
+        <li><a href="mailto:rajeshwaritraders12@gmail.com">rajeshwaritraders12@gmail.com</a></li>
+        <li><a href="#">Sathyamangalam, Erode – 638401</a></li>
+        <li><a href="#">www.rajeshwariglobal.com</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="ft-bottom">
+    <span>© 2025 Rajeshwari Global. All rights reserved.</span>
+    <span>Made in 🇮🇳 Tamil Nadu, India</span>
+    <span><a href="#">Privacy Policy</a></span>
+  </div>
+</footer>
+
+<script>
+window.addEventListener('load',()=>{setTimeout(()=>document.getElementById('loader').classList.add('gone'),800)});
+window.addEventListener('scroll',()=>{document.getElementById('mainNav').classList.toggle('scrolled',window.scrollY>60)});
+function toggleMenu(){document.getElementById('mobileMenu').classList.toggle('open')}
+function closeMenu(){document.getElementById('mobileMenu').classList.remove('open')}
+const obs=new IntersectionObserver((entries)=>{entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');obs.unobserve(e.target)}})},{threshold:0.1});
+document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+function sendEnquiry(){
+  const n=document.getElementById('fn').value.trim();
+  const e=document.getElementById('fe').value.trim();
+  const pr=document.getElementById('fpr').value;
+  if(!n||!e||!pr){alert('Please fill Name, Email and Product.');return}
+  const ok=document.getElementById('fok');
+  const btn=document.querySelector('.fsub');
+  ok.style.display='block';
+  btn.disabled=true;btn.textContent='✅ Enquiry Sent!';
+  setTimeout(()=>{ok.style.display='none';btn.disabled=false;btn.textContent='Send Enquiry →'},7000)
+}
+</script>
+</body>
+</html>
